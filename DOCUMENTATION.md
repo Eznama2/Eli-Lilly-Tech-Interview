@@ -41,10 +41,10 @@ Git & OneDrive Conflict
 Issue: My local file system (OneDrive) locked files while Git was trying to rename remote references, causing permission errors.
 Solution: I paused OneDrive syncing and manually configured the remotes using git remote set-url to point to my own repository while keeping the upstream link for reference.
 
-Data Types in JavaScript
+Relative File Paths in Python
 
-Issue: When calculating prices, I initially had issues where null values were breaking the display.
-Solution: I implemented a "Guard Clause" in the forEach loop. Before creating the HTML element, the code checks if (med.price === null) and assigns a fallback string.
+Issue: The frontend displayed a "Failed to load data" error. Upon checking the terminal, the backend was crashing with a FileNotFoundError because it could not locate data.json.
+Solution: The issue was caused by running the server from the project root (python backend/main.py), which made the relative path open('data.json') look in the wrong folder. I resolved this by navigating into the backend directory (cd backend) before running python main.py, ensuring the script's working directory matched the file location.
 
 ## Evaluation
 Overall, I am happy with the outcome. The application is functional, robust against bad data, and looks significantly better than the starting template.
