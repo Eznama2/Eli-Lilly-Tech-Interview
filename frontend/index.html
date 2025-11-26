@@ -14,7 +14,21 @@
         <h1>Medicine Tracker</h1>
     </header>
     <main>
+        <section id="form-section">
+            <h2>Add New Medicine</h2>
+            <div class="input-group">
+                <input type="text" id="med-name" placeholder="Medicine Name" required>
+                <input type="number" id="med-price" placeholder="Price" step="0.01">
+                <button onclick="createMedicine()">Add Medicine</button>
+            </div>
+        </section>
 
+        <hr>
+
+        <section id="list-section">
+            <h2>Current Inventory</h2>
+            <div id="medicine-list">Loading...</div>
+        </section>
     </main>
     <script src="script.js"></script>
 </body>
